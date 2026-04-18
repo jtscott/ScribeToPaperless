@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  S2P-Component.wxs
+
+  Installs ScribeToPaperless.exe alongside PdfScribe. Assumes the existing
+  PdfScribe install already defines an INSTALLFOLDER directory (typical name
+  in the PdfScribe project). If yours uses a different id (e.g. APPLICATIONFOLDER),
+  rename references below.
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Fragment>
+    <ComponentGroup Id="ScribeToPaperlessFiles" Directory="INSTALLFOLDER">
+
+      <Component Id="ScribeToPaperlessExeComponent" Guid="*">
+        <!--
+          Source path: adjust to wherever your ScribeToPaperless project's
+          Release build drops the exe. This assumes the solution layout:
+
+          <repo-root>/
+            PdfScribe/                  <- PdfScribe solution
+            ScribeToPaperless/          <- this project (sibling)
+              bin/Release/ScribeToPaperless.exe
+        -->
+        <File Id="ScribeToPaperlessExeFile"
+              Source="..\..\ScribeToPaperless\bin\Release\ScribeToPaperless.exe"
+              KeyPath="yes" />
+      </Component>
+
+      <!-- The app writes its own log/queue under %LOCALAPPDATA% at runtime;
+           nothing to install there. -->
+
+    </ComponentGroup>
+  </Fragment>
+</Wix>

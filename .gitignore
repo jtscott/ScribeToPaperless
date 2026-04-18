@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Local dev config (might have your token!)
+*.local.json
+config.json
+
+# Logs
+*.log
+
+# MSI build artefacts that are huge and rebuildable
+*.msi
+*.wixpdb
+*.wixobj
+
+# OS cruft
+Thumbs.db
+.DS_Store

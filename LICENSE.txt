@@ -1,0 +1,19 @@
+ScribeToPaperless is licensed under the GNU Affero General Public License
+version 3 (or, at your option, any later version).
+
+The full license text is at: https://www.gnu.org/licenses/agpl-3.0.txt
+
+You should download the full text from the link above and commit it to
+this file before publishing the repo — GitHub's license detector will
+pick it up automatically.
+
+AGPL was chosen for compatibility with the upstream PdfScribe project
+(which is AGPL because it links to Ghostscript, which is AGPL).
+
+A short summary (NOT legal advice, read the full text):
+  - You may use, modify, and redistribute this software.
+  - If you distribute modified versions, you must license the whole
+    thing under AGPL and include the source.
+  - If you run a modified version as a network service that others use,
+    you must offer them the source code too.
+  - There is no warranty.
